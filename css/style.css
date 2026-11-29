@@ -125,6 +125,123 @@ h2 + p {
 legend ~ label {
     font-weight: 600;
 }
+abbr[title] {
+    cursor: help;
+    text-decoration: underline dotted;
+}
 
+[class*="btn"] {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+/* ---------- Forms ---------- */
 
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    border: 2px solid #1f5fa8;
+    font-family: inherit;
+    font-size: 1rem;
+}
+/* ---------- Link icons ---------- */
+a[href*="mail.google.com"]::before {
+    content: "✉ ";
+}
 
+a[href^="https"]::after {
+    content: " ↗";
+}
+
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+
+a[href^="tel"]::before {
+    content: "☎ ";
+}
+
+a[download]::before {
+    content: "↓ ";
+}
+
+a[href*="mail.google.com"]::before {
+    content: "✉ ";
+}
+/* ---------- Link states ---------- */
+
+a:link {
+    color: #1f5fa8;
+}
+
+a:visited {
+    color: #6a3fa0;
+}
+
+a:hover {
+    color: hsl(37, 91%, 45%);
+    text-decoration: underline;
+}
+
+a:active {
+    color: #b03a2e;
+}
+/* ---------- Button hover ---------- */
+
+.btn:hover {
+    background-color: #174a84;
+}
+
+.btn-secondary:hover {
+    background-color: #445566;
+}
+/* ---------- Link states ---------- */
+
+a:link {
+    color: #1f5fa8;
+}
+
+a:visited {
+    color: #6a3fa0;
+}
+
+a:hover {
+    color: hsl(37, 91%, 45%);
+    text-decoration: underline;
+}
+
+a:active {
+    color: #b03a2e;
+}
+
+/* ---------- Button hover ---------- */
+
+.btn:hover {
+    background-color: #174a84;
+}
+
+.btn-secondary:hover {
+    background-color: #445566;
+}
+
+/* ---------- Positions ---------- */
+
+ol li:first-child {
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eef2f7;
+}
+/* ---------- Card hover ---------- */
+
+.card:hover {
+    background-color: #e8eef6;
+}
+/* ---------- Internal page link arrows ---------- */
+
+a[href$=".html"]:not(nav a)::after {
+    content: " →";
+}
